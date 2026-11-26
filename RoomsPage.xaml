@@ -49,8 +49,11 @@
             </ComboBox>
 
             <TextBlock Name="CountText" FontSize="14" Margin="5" VerticalAlignment="Center" MinWidth="150" TextWrapping="Wrap"/>
+
+            <Button Content="Добавить номер" Height="35" Margin="3" Click="AddButton_Click"/>
+
+            <Button Content="Бронирования" Height="35" Margin="3" Click="BookingsButton_Click"/>
             
-            <Button Content="Добавить номер" Height="35" Click="AddButton_Click"/>
         </StackPanel>
         <ListView Name="RoomsListView" Grid.Row="1" >
             <ListView.ItemTemplate>

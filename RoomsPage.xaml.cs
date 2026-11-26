@@ -22,6 +22,11 @@ namespace Hotel
             ApplyFilters();
         }
 
+        public void RefreshRooms()
+        {
+            LoadRooms();
+        }
+
         private void SearchBox_TextChanged(object sender, TextChangedEventArgs e)
         {
             ApplyFilters();
@@ -95,6 +100,11 @@ namespace Hotel
         private void AddButton_Click(object sender, RoutedEventArgs e)
         {
             Manager.MainFrame.Navigate(new AddEditPage());
+        }
+
+        private void BookingsButton_Click(object sender, RoutedEventArgs e)
+        {
+            Manager.MainFrame.Navigate(new BookingsPage());
         }
 
         private void EditButton_Click(object sender, RoutedEventArgs e)

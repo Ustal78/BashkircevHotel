@@ -46,9 +46,21 @@ namespace Hotel
                 return;
             }
 
+            if (price > 99999999.99m)
+            {
+                MessageBox.Show("Цена не может превышать 99 999 999,99!");
+                return;
+            }
+
             if (number <= 0 || capacity <= 0 || price <= 0)
             {
-                MessageBox.Show("Значения должны быть больше нуля!");
+                MessageBox.Show("Все значения должны быть больше нуля!");
+                return;
+            }
+
+            if (capacity > 6)
+            {
+                MessageBox.Show("Вместимость номера не может превышать 6 человек!");
                 return;
             }
 
